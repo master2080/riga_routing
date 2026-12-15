@@ -1,3 +1,6 @@
 osmnx
 geoalchemy2
 psycopg[binary]
+streamlit
+folium
+streamlit-folium
