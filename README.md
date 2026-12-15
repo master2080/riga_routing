@@ -177,12 +177,3 @@ the shorter route and wait at the extra light; faster walkers take a 66 m detour
 | `.venv\Scripts\activate` is blocked in PowerShell                       | Not needed — use the full `.venv\Scripts\python.exe` path, or run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once.                                  |
 | QGIS shows no new tables                                                  | Right-click the connection → Refresh.                                                                                                                              |
 
----
-
-## Known limitations (for the report)
-
-- A traffic-light wait is added whenever a route passes through a signal node, even when walking
-  straight along the sidewalk without crossing. Some "avoided lights" are therefore not real waits.
-- Delay values (45 s per light, 1.5 s/m for stairs) are assumptions, stored in the `cost_params` table.
-- Study area: OSM export box 24.0992–24.1206 E, 56.94465–56.95932 N. Streets that cross the edge are
-  included up to their end, so some nodes lie slightly outside the box.
